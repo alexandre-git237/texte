@@ -1,0 +1,22 @@
+.tendance{
+    padding: 10px;
+    background-color: rgb(236, 238, 240);
+    width: 300px;
+}
+.backend{
+    background-image: url("renouveau6.jpg");
+    color: white;
+    height: min-content;
+    /* background-color: red; */
+}
+.petit-flex{
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+}
+.contener_flex{
+    display: flex;
+}
+h3{
+    border-bottom: rgba(0, 0, 0, 0.155) 1px solid ;
+}
